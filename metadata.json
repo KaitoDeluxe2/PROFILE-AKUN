@@ -1,0 +1,5 @@
+{
+  "name": "Copy of User Profile Dashboard",
+  "description": "An interactive user profile page that displays user activity, statistics, and account settings. Features include a discussion activity feed, data visualization of user engagement, and AI-powered bio generation using the Gemini API.",
+  "requestFramePermissions": []
+}
